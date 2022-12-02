@@ -34,3 +34,16 @@ WarThunder uses git internally, we know this because in the fallback_settings.nu
 
 ![image](https://user-images.githubusercontent.com/38189170/205197888-d06c0408-08d9-404e-b2da-919f1a7f83fa.png)
 
+## WarThunder aces command line
+
+The aces binary for WT has command line functionality, but on macOS & Linux it is disabled, as there is a check that returns `""` for arguments for the aces binary.
+
+Estimated Documentation:
+```
+-forcestart            : Force start the launcher for some reason?
+-add_file_to_report    : the next argument is a the launcher log path, likely for error reporting
+-epic_token            : Epic token for the epic games launcher
+-eac_launcher_settings : EAC settings, there is one for 32bit & 64bit OS.
+-dmm_token             : Unknown purpose
+-skip_pkg_validation   : Added when ignoring game update
+```
