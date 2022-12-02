@@ -22,6 +22,11 @@ Creating a file called `developMode` in the game directory enables a development
 
 Unknown purpose, by passing a CLI argument `-devmount` and creating a folder `_scilauncher2_settings` in the game dir.
 
+Executing it seems to allow modifications to the game?
+
+![image](https://user-images.githubusercontent.com/38189170/205203664-faca6d60-8314-4ad4-b1f0-0d774cfcc23f.png)
+
+
 ## WT card_caps.json
 
 This file contains hundreds of GPUs and their various infos for some reason. (well the reason is to limit the capabilities of the game), but it seems that this is for low spec gpus, likely used to decide to go legacy mode or not.
