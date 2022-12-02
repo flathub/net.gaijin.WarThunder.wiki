@@ -1,0 +1,21 @@
+## Expert Mode
+
+Simply creating a file called `expertMode` in the game directory unlocks hidden features. For example, you can directly change the release type from expertMode.
+
+![image](https://user-images.githubusercontent.com/38189170/205195806-bfcd1702-5487-4a0d-bab7-8c96ad6f4db6.png)
+
+## Ignore game update
+
+You can ignore game updates with two ways.
+1. Creating a file called `ignoreGameUpdate` in the game folder
+2. Adding a command line argument `ignoreGameUpdate`
+
+This also allows one to choose `test`, `experimental` release types
+
+## Development mode
+
+Creating a file called `developMode` in the game directory enables a development flag.
+
+## Dev mount
+
+Unknown purpose, by passing a CLI argument `-devmount` and creating a folder `_scilauncher2_settings` in the game dir.
