@@ -49,6 +49,7 @@ Estimated Documentation:
 ```
 
 ## Development plan as of Dec 2, 2022
+
 ```
 
   TODO:
@@ -64,3 +65,7 @@ Estimated Documentation:
         - probably mgates\chars or better whatever else from network.blk?
     - collect logs game (configurable) (3 hours  - need find_files_ex wroking)
 ```
+
+## Possible CVE
+
+WarThunder keeps epic CLI secrets in plaintext, as well as their internal epic identification.
