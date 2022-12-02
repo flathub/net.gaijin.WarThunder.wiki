@@ -69,3 +69,7 @@ Estimated Documentation:
 ## Possible CVE
 
 WarThunder keeps epic CLI secrets in plaintext, as well as their internal epic identification.
+
+## Launcher min req disk space
+
+WT needs 1 GB of disk space, min to run the launcher
