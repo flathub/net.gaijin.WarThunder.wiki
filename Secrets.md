@@ -47,3 +47,20 @@ Estimated Documentation:
 -dmm_token             : Unknown purpose
 -skip_pkg_validation   : Added when ignoring game update
 ```
+
+## Development plan as of Dec 2, 2022
+```
+
+  TODO:
+  Small and general improvements:
+    - make special dialogue with brief system\network information and check boxes of what to collect (5 hours)
+
+  Major and future improvements (can be done mostly after general improvements):
+    - network avialibility for main servers (2-8 hours, if http async module is available)
+      - auth\sso
+      - yupmaster
+      - cdns (we need list of cdns available in public internet for this)
+      - public configs
+        - probably mgates\chars or better whatever else from network.blk?
+    - collect logs game (configurable) (3 hours  - need find_files_ex wroking)
+```
