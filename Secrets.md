@@ -23,3 +23,14 @@ Unknown purpose, by passing a CLI argument `-devmount` and creating a folder `_s
 ## WT card_caps.json
 
 This file contains hundreds of GPUs and their various infos for some reason. (well the reason is to limit the capabilities of the game), but it seems that this is for low spec gpus, likely used to decide to go legacy mode or not.
+
+## Git directory
+
+WarThunder uses git internally, we know this because in the fallback_settings.nut file there is a comment in regards to it. It seems people have been editing the file in the wrong place quite a bit. :D
+
+```
+//THIS FILE placed in git launcher/client/scilauncher2/<...>/_launcher_settings. Do not edit it elsewhere
+```
+
+![image](https://user-images.githubusercontent.com/38189170/205197888-d06c0408-08d9-404e-b2da-919f1a7f83fa.png)
+
