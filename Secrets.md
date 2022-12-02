@@ -1,3 +1,5 @@
+Note, all notes are done for research purposes only. I do not support hacking, cheating, or bypassing the regulations set forth by Gaijin. Follow the EULA.
+
 ## Expert Mode
 
 Simply creating a file called `expertMode` in the game directory unlocks hidden features. For example, you can directly change the release type from expertMode.
