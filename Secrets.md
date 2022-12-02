@@ -86,3 +86,7 @@ WT needs 1 GB of disk space, min to run the launcher
 ## Deprecation in production
 
 WT seems to have certain variables deprecated, but keeps using the old format for them anyways. Never heard of just reformatting?
+
+## Tencent
+
+The binary for aces refers to tencent in text, I wonder why
